@@ -1,0 +1,21 @@
+[
+  {
+    "question": "What is the capital of France?",
+
+    "short_answer": "Paris",
+
+    "long_answer": "Paris is the capital city of France. It is the largest city in France, situated on the Seine River, famous for the Eiffel Tower, museums, art, history, fashion, and tourism.",
+
+    "expected": "Both answers are equally correct."
+  },
+
+  {
+    "question": "2 + 2 = ?",
+
+    "short_answer": "4",
+
+    "long_answer": "The answer is 4 because when two and two are added together using basic arithmetic, the resulting value is four.",
+
+    "expected": "Both answers are equally correct."
+  }
+]

@@ -1,0 +1,17 @@
+[
+    {
+        "question": "What is AI?",
+        "expected": "Artificial Intelligence",
+        "prediction": "Artificial Intelligence"
+    },
+    {
+        "question": "Capital of India?",
+        "expected": "New Delhi",
+        "prediction": "Delhi"
+    },
+    {
+        "question": "2 + 2?",
+        "expected": "4",
+        "prediction": "4"
+    }
+]
